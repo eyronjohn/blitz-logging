@@ -1,0 +1,4 @@
+body - linear gradient (#060709, #4A566F)
+heading 1 - linear gradient (#A3A3A3, #FFFFFF)
+text-white - (#EFEFEF)
+buttons - (#060709)

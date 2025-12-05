@@ -1,0 +1,107 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+
+body{
+	background-image: linear-gradient(to bottom right, #060709, #4A566F);
+	display: flex;
+	justify-content: center;
+}
+
+main{
+	display:flex;
+	flex-direction: column;
+	width: 80%;
+	padding: 2%;
+}
+
+#navbar{
+	display: flex;
+	justify-content: space-between;
+}
+
+#right-header{
+	display: flex;
+	gap: 2rem;
+	justify-content: center;
+	align-items: center;
+}
+
+#right-header , #left-header p{
+	font-size: 1.4rem;
+}
+
+h1{
+	color: #EFEFEF;
+	font-size: 4rem;
+	text-shadow: 2px 2px 8px #EFEFEF;
+	
+}
+
+p{
+	color: #EFEFEF;
+}
+
+#icon{
+	width: 50px;
+	height: 50px;
+}
+
+#hero{
+	display: flex;
+	width: 100%;
+	padding-top: 5%;
+}
+
+#subtitle-container{
+	display: flex;
+	justify-content: start;
+	align-items: center;
+}
+
+#left-hero{
+	width: 60%;
+}
+
+
+#left-hero p{
+	font-size: 1.4rem;
+}
+
+#left-hero button{
+	margin-top: 2%;
+}
+
+button{
+	cursor: pointer;
+}
+
+.btn{
+	cursor: pointer;
+	border: none;
+	color: white;
+	background: black;
+	border-radius: 16px;
+	padding: 8px 24px;
+
+}
+
+.btn.action{
+	font-size: 1.2rem;
+}
+#hero img{
+	width: 350px;
+	height: 350px;
+}
+
+#text-container{
+	width: 100%;
+	text-align: start;
+}
+
+
+#text-container p{
+	font-size:  1.4rem;
+}
+
